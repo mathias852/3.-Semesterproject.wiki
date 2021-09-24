@@ -35,6 +35,8 @@
 - Give some objectivs and then add some milestones
 - Some seperate problem definition and the objectives
 - Meetings from now on (when electronic) has to be via Zoom - easier for supervisor
+- Eun-Young has sent a template of the report contents
+
 
 *** 
 # To do for next week
