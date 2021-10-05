@@ -1,0 +1,1 @@
+No meeting has been conducted, hence no notes.
